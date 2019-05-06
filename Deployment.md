@@ -86,6 +86,7 @@ sudo vim /etc/uwsgi/vassals/cybered.ini
 
 # The Django project path
 chdir = /opt/cybersec-project/cybered/
+venv = /opt/virtualenvs/cybered/
 module = cybered.wsgi
 
 master = true
